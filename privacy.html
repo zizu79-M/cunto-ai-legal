@@ -10,7 +10,7 @@
 <main>
 <nav><a href="/">← Cunto AI</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">Cunto AI · Effective 24 December 2026</p>
+<p class="meta">Cunto AI · Effective 25 December 2026</p>
 
 <p>Cunto AI is a calorie-tracking app that recognizes food from photos and descriptions, for food from any cuisine. This policy explains what information the app handles, why, and the choices you have. It is written to be read, not skimmed, so it is short.</p>
 
@@ -24,6 +24,11 @@
 <tr><td>How you heard about Cunto AI (optional)</td><td>One optional question when you set up the app</td><td>To understand where new users come from; never shared with advertisers</td></tr>
 <tr><td>Meals you log (name, calories, protein, carbs, fat, time, and whether it was breakfast, lunch, dinner or a snack) and weights you record</td><td>What you add in the app</td><td>To show your daily totals and progress</td></tr>
 <tr><td>Food photos and text descriptions</td><td>Photos you take or choose, and descriptions you type</td><td>To identify the food and estimate its nutrition</td></tr>
+<tr><td>AI Coach messages you send</td><td>What you type in the AI Coach</td><td>To answer your question</td></tr>
+<tr><td>A count of your AI Coach messages per day, and your time zone</td><td>Created automatically</td><td>To apply the daily message limit fairly</td></tr>
+<tr><td>Workouts you finish, and the weights and repetitions you log</td><td>What you log under Log exercise</td><td>To show your activity and start from your last weight. This stays on your phone</td></tr>
+<tr><td>Your meal plan choices (kind of plan, foods you like, foods and allergens to leave out) and your shopping list</td><td>What you choose in the Meal plan</td><td>To build your weekly meal plan on your phone. This stays on your phone</td></tr>
+<tr><td>Groups: the display name you choose, and your weekly numbers (days logged, streak, weigh-ins)</td><td>What you enter when you create or join a group, and your activity in the app</td><td>To show the group's members and their progress to each other</td></tr>
 <tr><td>Barcodes you scan</td><td>The camera</td><td>To look up packaged products</td></tr>
 <tr><td>Account details: an anonymous user ID, and if you sign in, your email address or your Apple or Google account identifier</td><td>Created automatically, or when you sign in</td><td>To back up your data and let you use it on another phone</td></tr>
 <tr><td>Subscription status and purchase records</td><td>Apple App Store or Google Play, through RevenueCat</td><td>To unlock Cunto AI Pro and handle renewals</td></tr>
@@ -33,18 +38,29 @@
 <p>Cunto AI does not use advertising networks or third-party analytics trackers, does not collect your contacts or precise location, and does not sell your information.</p>
 
 <h3>Apple Health</h3>
-<p>Apple Health is off until you switch it on under Preferences. When it is on, Cunto AI reads your step count, your workouts and your most recent body weight from the Health app, and writes the meals you log (calories, protein, carbohydrates and fat) and your weigh-ins back to it. Steps and workouts are shown on your phone and are not uploaded to our servers. Health data is never used for advertising or marketing, is never shared with third parties, and is never sold. You can switch Apple Health off at any time in Preferences, or in the iPhone Settings app under Health &rsaquo; Data Access &amp; Devices &rsaquo; Cunto AI.</p>
+<p>Apple Health is off until you switch it on under Preferences. When it is on, Cunto AI reads your step count, your workouts and your most recent body weight from the Health app, and writes the meals you log (calories, protein, carbohydrates and fat) and your weigh-ins back to it. Steps and workouts are shown on your phone and are not uploaded to our servers. Health data is never used for advertising or marketing, is never shared with third parties, and is never sold. Workouts that come from Apple Health are not sent to the AI Coach. You can switch Apple Health off at any time in Preferences, or in the iPhone Settings app under Health &rsaquo; Data Access &amp; Devices &rsaquo; Cunto AI.</p>
 
 <h2>3. Food photos and the AI</h2>
 <p>When you snap a photo or describe a meal, the photo or text is sent over an encrypted connection to our server and then to Anthropic, the company whose Claude model identifies the food. The photo is used only to produce that one answer. We do not store your food photos on our servers, and the photo stays on your phone. Anthropic processes it under its commercial API terms, which do not allow it to be used to train their models. Scanning is part of Cunto AI Pro, and members can scan as many meals as they like. We keep a count of requests per account per day, only to detect automated abuse of the service.</p>
 
+<h3>AI Coach</h3>
+<p>The AI Coach is part of Cunto AI Pro. The first time you open it, the app tells you what is sent and asks for your agreement. When you send a message, your goal, your daily calorie and macro targets, what you have eaten today, the exercise you logged in the app today, and your message (with your previous question and its answer) are sent over an encrypted connection to our server and then to Anthropic to write the answer. Your name and email are not sent. Your conversation is kept on your phone, not on our servers, and starts fresh each day. Anthropic processes this under its commercial API terms, which do not allow it to be used to train their models. The coach gives general food and fitness guidance. It is not medical advice.</p>
+<p>The first time you scan a meal, the app also tells you that the photo or description is sent to Anthropic, and asks for your agreement.</p>
+
+<h3>Meal plan</h3>
+<p>Your weekly meal plan and shopping list are built on your phone from a library of meals inside the app. No AI is used and nothing about your plan is sent to us or to anyone else.</p>
+
+<h3>Groups</h3>
+<p>Groups are optional. If you create or join a group, the other members of that group can see the display name you chose and your weekly numbers for the group's challenge (for example, how many days you logged). They cannot see your meals, your weight, your email or anything else. You can leave a group at any time, and the person who created a group can remove members. Use the report link in a group to tell us about a name or description that should not be there.</p>
+
 <h2>4. Where your data lives</h2>
-<p>Everything you enter is stored on your phone first. If the app can reach our server, your plan, meals and weights are also backed up to your account so you can restore them on a new phone. Accounts and data are hosted by Supabase. If you never sign in, your account is anonymous: it has no name or email attached, only a random ID.</p>
+<p>Everything you enter is stored on your phone first. If the app can reach our server, your plan, meals and weights are also backed up to your account (and, if you use Groups, your display name and weekly numbers) so you can restore them on a new phone. Accounts and data are hosted by Supabase. If you never sign in, your account is anonymous: it has no name or email attached, only a random ID.</p>
 
 <h2>5. Who else sees your data</h2>
 <ul>
 <li><strong>Supabase</strong> hosts our database and sign-in system.</li>
-<li><strong>Anthropic</strong> receives food photos and descriptions to identify the food, as described above.</li>
+<li><strong>Anthropic</strong> receives food photos, descriptions and AI Coach messages to produce the answers, as described above.</li>
+<li><strong>Other members of a group you join</strong> see your display name and weekly numbers, as described above.</li>
 <li><strong>RevenueCat</strong>, together with <strong>Apple</strong> or <strong>Google</strong>, handles subscriptions. We never see your card details.</li>
 <li><strong>Open Food Facts</strong> receives the barcode number when you scan a packaged product, nothing else.</li>
 <li><strong>Apple</strong> or <strong>Google</strong> if you choose to sign in with them.</li>
@@ -52,7 +68,7 @@
 <p>These companies act on our instructions to provide the app. We may also disclose information if the law requires it.</p>
 
 <h2>6. Keeping and deleting your data</h2>
-<p>Your data is kept while you use the app. You can delete it at any time inside the app under Settings: "Clear meal history", "Clear weight history", or "Delete my account and all data". Deleting your account removes your plan, meals, weights and the account itself from your phone and from our servers. It cannot be undone. Your subscription is separate and is managed through your Apple or Google account; cancel it there.</p>
+<p>Your data is kept while you use the app. You can delete it at any time inside the app under Settings: "Clear meal history", "Clear weight history", or "Delete my account and all data". Deleting your account removes your plan, meals, weights, group memberships, AI Coach usage counts and the account itself from your phone and from our servers. It cannot be undone. Your subscription is separate and is managed through your Apple or Google account; cancel it there.</p>
 
 <h2>7. Security</h2>
 <p>Data travels over encrypted connections. On our servers, each person can only read and change their own rows. The AI key never leaves our server and is never included in the app. No system is perfectly secure, so please use a device passcode and keep your account email safe.</p>
